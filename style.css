@@ -57,6 +57,35 @@ main {
   color: var(--muted);
 }
 
+button {
+  font: inherit;
+  background: #fafafa;
+  border: 1px solid var(--line);
+  padding: 7px 10px;
+  border-radius: 4px;
+  cursor: pointer;
+  text-align: left;
+  color: var(--ink);
+}
+
+button:hover {
+  background: #f0efea;
+}
+
+.tool.active {
+  background: var(--ink);
+  color: #fff;
+  border-color: var(--ink);
+}
+
+.actions button {
+  text-align: center;
+}
+
+input[type="range"] {
+  width: 100%;
+}
+
 input[type="color"] {
   width: 100%;
   height: 34px;
@@ -64,6 +93,20 @@ input[type="color"] {
   border: 1px solid var(--line);
   border-radius: 4px;
   background: white;
+  cursor: pointer;
+}
+
+.palette {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 4px;
+  margin-top: 4px;
+}
+
+.swatch {
+  height: 22px;
+  border-radius: 3px;
+  border: 1px solid rgba(0,0,0,0.08);
   cursor: pointer;
 }
 

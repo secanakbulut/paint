@@ -14,8 +14,23 @@
   <main>
     <aside class="tools">
       <div class="group">
+        <button data-tool="brush" class="tool active">brush</button>
+        <button data-tool="eraser" class="tool">eraser</button>
+      </div>
+
+      <div class="group">
+        <label>size <span id="sizeLabel">6</span></label>
+        <input id="size" type="range" min="1" max="60" value="6" />
+      </div>
+
+      <div class="group">
         <label>color</label>
         <input id="color" type="color" value="#1f1f1f" />
+        <div class="palette" id="palette"></div>
+      </div>
+
+      <div class="group actions">
+        <button id="clear">clear</button>
       </div>
     </aside>
 
