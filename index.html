@@ -9,15 +9,17 @@
 <body>
   <header>
     <h1>paint</h1>
+    <span class="hint">click and drag. f for fill, b for brush, e for eraser.</span>
   </header>
 
   <main>
     <aside class="tools">
       <div class="group">
-        <button data-tool="brush" class="tool active">brush</button>
-        <button data-tool="eraser" class="tool">eraser</button>
-        <button data-tool="line" class="tool">line</button>
-        <button data-tool="rect" class="tool">rect</button>
+        <button data-tool="brush" class="tool active" title="brush (b)">brush</button>
+        <button data-tool="eraser" class="tool" title="eraser (e)">eraser</button>
+        <button data-tool="line" class="tool" title="line (l)">line</button>
+        <button data-tool="rect" class="tool" title="rectangle (r)">rect</button>
+        <button data-tool="fill" class="tool" title="fill (f)">fill</button>
       </div>
 
       <div class="group">
@@ -32,8 +34,9 @@
       </div>
 
       <div class="group actions">
-        <button id="undo">undo</button>
+        <button id="undo" title="undo (ctrl+z)">undo</button>
         <button id="clear">clear</button>
+        <button id="download">download png</button>
       </div>
     </aside>
 
