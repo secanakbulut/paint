@@ -1,5 +1,7 @@
 # paint
 
+![](docs/screenshot.png)
+
 A small in-browser paint app. Brush, eraser, line, rectangle, paint bucket, color picker, undo, and a download as png button.
 
 I built this because I wanted to write a flood fill from scratch. The rest of the tools came along for the ride.
